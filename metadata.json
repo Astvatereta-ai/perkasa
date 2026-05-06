@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Chat (WhatsApp Style)",
+  "description": "A high-fidelity WhatsApp-inspired chatbot powered by Gemini AI, featuring real-time messaging, polished animations, and a familiar mobile-first interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
